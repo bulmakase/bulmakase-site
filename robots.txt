@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bulmakase.github.io/bulmakase-site/sitemap.xml
