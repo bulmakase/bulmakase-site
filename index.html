@@ -349,10 +349,12 @@
     .gallery img {
       display: block;
       width: 100%;
+      height: auto;
       aspect-ratio: 1 / 1;
       object-fit: cover;
       object-position: center;
     }
+    .gallery img.pos-low { object-position: center 62%; }
     .gallery figcaption {
       padding: 9px 12px 11px;
       font-size: 12.5px;
@@ -464,7 +466,7 @@
       <p class="gallery-note">고화력 토치로 한 점씩 직화하는 불초밥과 매장에서 차려내는 한상을 사진으로 담았습니다.</p>
       <div class="gallery">
         <figure>
-          <img src="images/torch-aburi-sushi.jpg" width="720" height="1280"
+          <img src="images/torch-aburi-sushi.jpg" width="720" height="1280" class="pos-low"
                alt="타임스퀘어 근처 초밥 맛집 불마카세 영등포점에서 토치로 직화하는 연어 불초밥"
                loading="lazy" decoding="async" />
           <figcaption>다찌 자리에서 토치로 겉만 살짝 익혀내는 직화 불초밥</figcaption>
